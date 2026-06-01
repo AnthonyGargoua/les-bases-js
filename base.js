@@ -1,3 +1,5 @@
+/*Manipulez des données avec JavaScript*/
+
 // let totalLivres = 500
 
 // totalLivres += 50
