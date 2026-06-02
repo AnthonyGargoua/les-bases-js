@@ -1,3 +1,18 @@
+// 1. Déclaration de fonction
+function add1(a, b) {
+return a + b;
+}
+
+// 2. Expression de fonction
+const add2 = function (a, b) {
+return a + b;
+};
+// 3. Arrow function
+const add3 = (a, b) => a + b;
+console.log(add1(2, 3)); // 5
+console.log(add2(2, 3)); // 5
+console.log(add3(2, 3)); // 5
+
 /*Manipulez des données avec JavaScript*/
 
 // let totalLivres = 500
